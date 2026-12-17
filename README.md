@@ -1,3 +1,6 @@
+# AI assistance disclosure: 
+This project was developed with the assistance of AI tools. AI-generated code and suggestions may contain errors or limitations, so they should be reviewed and tested before being used or modified. AI assistance does not replace human judgment or responsibility for the project.
+
 # Dictation Glow (SekaiPop plugin) 0.3.1
 
 A soft, animated glow that appears while **hyprwhspr** is listening and reacts to microphone activity. It runs as a click-through overlay on each screen.
