@@ -1,0 +1,122 @@
+{
+    "id": "voiceglow",
+    "name": "Dictation Glow",
+    "version": "0.3.1",
+    "api": 1,
+    "description": "A soft Gemini-style glow while hyprwhspr is listening. Choose an outline ring or a diffuse bottom glow, with Gemini, SekaiPop theme, or custom colours.",
+    "icon": "graphic_eq",
+    "bar": {
+        "label": "Dictation Glow",
+        "icon": "graphic_eq"
+    },
+    "settings": {
+        "style": "outline",
+        "thickness": 8,
+        "radius": 0,
+        "colorMode": "gemini",
+        "color1": "#4285f4",
+        "color2": "#9b72cb",
+        "color3": "#d96570",
+        "color4": "#f9ab00",
+        "sensitivity": 4,
+        "size": 240,
+        "preview": false
+    },
+    "settingsInfo": {
+        "style": {
+            "label": "Style",
+            "description": "Outline = a soft ring around the screen edge. Bottom = a glow rising from the bottom edge.",
+            "choices": [
+                {
+                    "value": "outline",
+                    "label": "Outline"
+                },
+                {
+                    "value": "bottom",
+                    "label": "Bottom glow"
+                }
+            ],
+            "group": "Look"
+        },
+        "thickness": {
+            "label": "Outline thickness (px)",
+            "description": "Outline style only.",
+            "min": 2,
+            "max": 30,
+            "step": 2,
+            "group": "Look"
+        },
+        "radius": {
+            "label": "Outline corner radius (px)",
+            "description": "Outline style only. Raise it if your screen corners are rounded.",
+            "min": 0,
+            "max": 60,
+            "step": 4,
+            "group": "Look"
+        },
+        "colorMode": {
+            "label": "Colours",
+            "description": "Gemini = the classic blue / purple / pink / amber. Theme = follows your SekaiPop palette (and so matugen). Custom = the four fields below.",
+            "choices": [
+                {
+                    "value": "gemini",
+                    "label": "Gemini"
+                },
+                {
+                    "value": "theme",
+                    "label": "SekaiPop theme"
+                },
+                {
+                    "value": "custom",
+                    "label": "Custom"
+                }
+            ],
+            "group": "Look"
+        },
+        "color1": {
+            "label": "Custom colour 1",
+            "description": "Hex, like #4285f4. Only used in Custom mode.",
+            "group": "Look"
+        },
+        "color2": {
+            "label": "Custom colour 2",
+            "description": "Hex, like #9b72cb. Only used in Custom mode.",
+            "group": "Look"
+        },
+        "color3": {
+            "label": "Custom colour 3",
+            "description": "Hex, like #d96570. Only used in Custom mode.",
+            "group": "Look"
+        },
+        "color4": {
+            "label": "Custom colour 4",
+            "description": "Hex, like #f9ab00. Only used in Custom mode.",
+            "group": "Look"
+        },
+        "sensitivity": {
+            "label": "Voice sensitivity",
+            "description": "How strongly the glow reacts to your voice. Raise it if it barely moves.",
+            "min": 1,
+            "max": 12,
+            "step": 1,
+            "group": "Look"
+        },
+        "size": {
+            "label": "Bottom glow height (px)",
+            "min": 120,
+            "max": 480,
+            "step": 20,
+            "group": "Look",
+            "description": "Bottom glow style only."
+        },
+        "preview": {
+            "label": "Test animation",
+            "description": "Shows the glow with a fake voice, without recording. Turn it off when you are done.",
+            "group": "Test"
+        }
+    },
+    "groups": [
+        "Look",
+        "Test"
+    ]
+}
